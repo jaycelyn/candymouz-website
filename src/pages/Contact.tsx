@@ -32,14 +32,14 @@ const Contact = () => {
         {
             icon: <Mail size={24} />,
             title: "Email",
-            value: "hello@candymouz.com",
-            link: "mailto:hello@candymouz.com",
+            value: "candymouz@gmail.com",
+            link: "mailto:candymouz@gmail.com",
         },
         {
             icon: <Phone size={24} />,
             title: "Phone",
-            value: "+1 (555) 123-4567",
-            link: "tel:+15551234567",
+            value: "+62 857 5571 9962",
+            link: "tel:+6285755719962",
         },
         {
             icon: <MapPin size={24} />,
@@ -65,7 +65,7 @@ const Contact = () => {
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
                     >
-                        <h2 className="text-3xl font-bold mb-8">Kirim Pesan kepada Kami</h2>
+                        <h2 className="text-3xl font-bold mb-8">leave us a comment!</h2>
                         <form onSubmit={handleSubmit} className="space-y-6">
                             <div>
                                 <label className="block text-sm font-semibold mb-2">Nama</label>
@@ -94,19 +94,6 @@ const Contact = () => {
                             </div>
 
                             <div>
-                                <label className="block text-sm font-semibold mb-2">Subjek</label>
-                                <input
-                                    type="text"
-                                    name="subject"
-                                    value={formState.subject}
-                                    onChange={handleChange}
-                                    required
-                                    placeholder="Apa yang Ingin Disampaikan?"
-                                    className="w-full px-4 py-3 rounded-xl border border-black/10 focus:outline-none focus:ring-2 focus:ring-brand-terracotta bg-white transition-all"
-                                />
-                            </div>
-
-                            <div>
                                 <label className="block text-sm font-semibold mb-2">Pesan</label>
                                 <textarea
                                     name="message"
@@ -126,7 +113,7 @@ const Contact = () => {
                                 className="w-full flex items-center justify-center gap-2"
                             >
                                 <Send size={18} />
-                                Kirim Pesan
+                                Kirim!
                             </Button>
                         </form>
                     </motion.div>

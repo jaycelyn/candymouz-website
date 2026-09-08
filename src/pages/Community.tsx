@@ -84,19 +84,19 @@ const Community = () => {
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                         {[
                             {
-                                quote: "Candymouz completely changed how I experience my cycle. The community support is amazing!",
-                                author: "Jessica M.",
-                                role: "Community Member",
+                                quote: "Rasa permennya enak banget, dan aku merasa lebih nyaman selama siklus menstruasi!",
+                                author: "Rahmadani Intan.",
+                                role: "Member Komunitas",
                             },
                             {
-                                quote: "Finally found products and people who truly understand. This is more than a brand.",
-                                author: "Sarah K.",
-                                role: "Active Contributor",
+                                quote: "Rasanya ga eneg dimakan dan ga kemanisan! Aku suka banget sama produk ini.",
+                                author: "Hafizza Hazzna.",
+                                role: "Member Komunitas",
                             },
                             {
-                                quote: "The educational content and community discussions have been incredibly empowering.",
-                                author: "Emma L.",
-                                role: "Wellness Advocate",
+                                quote: "Setelah makan permen dari Canymouz ini aku jadi jarang banget nyeri haid.",
+                                author: "Sabrina Putri.",
+                                role: "Member Komunitas",
                             },
                         ].map((testimonial, i) => (
                             <Card key={i} delay={i * 0.1} className="flex flex-col justify-between">
